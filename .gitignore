@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Data written by the generate_*_fig_data.m scripts
+figure_generation/data/*.mat
+
+# Figures written by the figure scripts (the schematics they embed are tracked)
+figure_generation/figs/*.pdf
+figure_generation/figs/schematics/*.png
